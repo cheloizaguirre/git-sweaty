@@ -3222,5 +3222,31 @@
     "start_date_local": "2026-11-26T21:00:32Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 6306.2,
+    "elevation_gain": 25.0,
+    "id": "21225916661",
+    "moving_time": 838.0,
+    "name": "Zwift - Classique in London",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T15:12:44Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 11104.0,
+    "elevation_gain": 83.0,
+    "id": "21226197474",
+    "moving_time": 1657.0,
+    "name": "Zwift - Fine and Sandy in Makuri Islands",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T15:27:26Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
