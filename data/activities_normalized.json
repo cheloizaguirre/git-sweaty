@@ -3248,5 +3248,18 @@
     "start_date_local": "2026-12-04T15:27:26Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 31188.8,
+    "elevation_gain": 47.0,
+    "id": "21275010104",
+    "moving_time": 3786.0,
+    "name": "Zwift - JOIN: 5x 5 min strength",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T17:10:49Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
