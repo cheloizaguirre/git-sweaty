@@ -3261,5 +3261,44 @@
     "start_date_local": "2026-12-08T17:10:49Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 8720.8,
+    "elevation_gain": 71.0,
+    "id": "21300366419",
+    "moving_time": 1074.0,
+    "name": "Zwift - The Epiloch in Scotland",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T20:35:42Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 9605.4,
+    "elevation_gain": 78.0,
+    "id": "21300603532",
+    "moving_time": 1186.0,
+    "name": "Zwift - Innsbruckring in Innsbruck",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T20:54:45Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 10130.1,
+    "elevation_gain": 61.0,
+    "id": "21300853841",
+    "moving_time": 1393.0,
+    "name": "Zwift - Lutece Express in Paris",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T21:15:14Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

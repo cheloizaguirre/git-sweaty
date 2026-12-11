@@ -2509,6 +2509,36 @@
       "subtype": "VirtualRide",
       "type": "VirtualRide",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "distance": 8720.8,
+      "elevation_gain": 71.0,
+      "hour": 20,
+      "moving_time": 1074.0,
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "distance": 9605.4,
+      "elevation_gain": 78.0,
+      "hour": 20,
+      "moving_time": 1186.0,
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "distance": 10130.1,
+      "elevation_gain": 61.0,
+      "hour": 21,
+      "moving_time": 1393.0,
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4660,11 +4690,22 @@
           "distance": 31188.8,
           "elevation_gain": 47.0,
           "moving_time": 3786.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21300366419",
+            "21300603532",
+            "21300853841"
+          ],
+          "count": 3,
+          "distance": 28456.299999999996,
+          "elevation_gain": 210.0,
+          "moving_time": 3653.0
         }
       }
     }
   },
-  "generated_at": "2026-12-10T14:59:26.475669+00:00",
+  "generated_at": "2026-12-11T16:00:39.496826+00:00",
   "other_bucket": "OtherSports",
   "repo": "cheloizaguirre/git-sweaty",
   "source": "strava",
