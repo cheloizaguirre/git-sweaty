@@ -3300,5 +3300,18 @@
     "start_date_local": "2026-12-10T21:15:14Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 29309.2,
+    "elevation_gain": 120.0,
+    "id": "21321196268",
+    "moving_time": 3629.0,
+    "name": "Zwift - JOIN: Intensive endurance",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-12T16:30:13Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
