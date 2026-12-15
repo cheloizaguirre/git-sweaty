@@ -3313,5 +3313,18 @@
     "start_date_local": "2026-12-12T16:30:13Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 19343.5,
+    "elevation_gain": 346.0,
+    "id": "21355651854",
+    "moving_time": 3637.0,
+    "name": "Zwift - JOIN: 2 sets 40-20s",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-15T17:12:25Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
