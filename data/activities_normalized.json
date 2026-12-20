@@ -3326,5 +3326,18 @@
     "start_date_local": "2026-12-15T17:12:25Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 43500.3,
+    "elevation_gain": 1158.0,
+    "id": "21397056805",
+    "moving_time": 10695.0,
+    "name": "Zwift - eFondo: JOIN Bambino Fondo",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T10:00:17Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
