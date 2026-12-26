@@ -3365,5 +3365,31 @@
     "start_date_local": "2026-12-22T15:20:08Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 13516.3,
+    "elevation_gain": 53.0,
+    "id": "21463409106",
+    "moving_time": 1655.0,
+    "name": "Zwift - Volcano Flat in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-25T14:12:13Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 6800.0,
+    "elevation_gain": 88.0,
+    "id": "21465696573",
+    "moving_time": 1019.0,
+    "name": "Afternoon Ride",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-25T15:02:43Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
